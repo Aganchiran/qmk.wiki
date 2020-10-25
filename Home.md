@@ -3,6 +3,6 @@
 1. Clone the repository in a local directory (e.g. D:/Projects/Corne-ble/qmk).
 2. Download the SDK for the nRFMicro (nRF5_SDK_15.0.0_a53641a.zip) https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 3. Extract the SDK in the same directory where is the project (e.g. D:/Projects/Corne-ble/nRF5_SDK_15.0.0_a53641a). It is possible to set it in a different directory but then the build.cmd script must also be changed (or specify the route every time with the arguments).
-4. Install MSYS2 following its installation guide https://www.msys2.org/
+4. Install MSYS2 following the installation guide https://www.msys2.org/
 5. Install WSL with a linux distribution (e.g. Ubuntu 20.04 LTS) https://docs.microsoft.com/es-es/windows/wsl/install-win10
 
