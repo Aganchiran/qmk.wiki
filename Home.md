@@ -7,5 +7,5 @@
 5. Install WSL with a linux distribution (e.g. Ubuntu 20.04 LTS) https://docs.microsoft.com/es-es/windows/wsl/install-win10
 
 ### Compiling
-To compile, open a MSYS2 console and execute build_both.cmd. It is possible to just drag and drop the file in the console and hit enter.
+To compile, open a MSYS2 console and execute build_both.cmd. It is possible to just drag and drop the file in the console and hit enter. The script has 4 optional parameters <keymap> <keyboard> <project_path> <sdk_path>.
 
