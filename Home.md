@@ -29,6 +29,6 @@ To compile, open a MSYS2 console and execute build_both.cmd. If the default stru
 It is possible to compile the code for only one of the halves by running build.cmd instead of build_both.cmd. This one has 5 parameters `<role>` `<keymap>` `<keyboard>` `<project_path>` `<sdk_path>`, role can be master or slave.
 
 If the project structure is different from default, you may specify it with the parameters `<project_path>` `<sdk_path>` or change its default values in build.cmd:
-`if "%4"=="" set project_path=%root_directory%qmk`
-`if "%5"=="" set sdk_path=%root_directory%nRF5_SDK_15.0.0_a53641a`
+ `if "%4"=="" set project_path=%root_directory%qmk`
+ `if "%5"=="" set sdk_path=%root_directory%nRF5_SDK_15.0.0_a53641a`
 
