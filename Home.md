@@ -1,5 +1,3 @@
-### WIP
-
 ### Setting up the environment
 
 1. Clone the repository in a local directory (e.g. D:/Projects/Corne-ble/qmk).
@@ -32,3 +30,6 @@ If the project structure is different from default, you may specify it with the 
 * `if "%4"=="" set project_path=%root_directory%qmk`
 * `if "%5"=="" set sdk_path=%root_directory%nRF5_SDK_15.0.0_a53641a`
 
+### Flashing
+
+To flash the keyboard, go to <YOUR_PATH>/qmk/keyboards/<YOUR_KEYBOARD>/precompiled and copy the firmware of one of the halves, connect the keyboard via USB, press the reset button twice to set the keyboard in flashing mode, wait for the storage of the keyboard to be recogniced and paste the firmware into the keyboard.
