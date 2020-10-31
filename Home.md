@@ -22,7 +22,7 @@
 7. Go to the system configuration folder of MSYS2 (e.g. C:/msys64/etc) open the file named 'profile' with a plain text editor and add `export PATH=$PATH:<your path to arm-none-eabi-gcc.exe>` at the end of the file (e.g. `export PATH=$PATH:"/c/Program Files (x86)/GNU Tools ARM Embedded/6.2 2016q4/bin"`). It is important to use quotes to escape special characters, forward slashes instead of backslashes and name the disk with a single letter preceeded with a forward slash.
 
 ### Compiling
-To compile, open a MSYS2 console and execute build_both.cmd. If the default structure of the project is mantained it is possible to just drag and drop the file in the console and hit enter. The script has 4 optional parameters `<keymap>` `<keyboard>` `<project_path>` `<sdk_path>`, but usually only the keymap has to be specified.
+To compile, open a MSYS2 console and execute build_both.cmd (e.g. D:/Projects/Corne-ble/qmk/keyboards/corne_ble/build_both.cmd). If the default structure of the project is mantained it is possible to just drag and drop the file in the console and hit enter. The script has 4 optional parameters `<keymap>` `<keyboard>` `<project_path>` `<sdk_path>`, but usually only the keymap has to be specified.
 
 It is possible to compile the code for only one of the halves by running build.cmd instead of build_both.cmd. This one has 5 parameters `<role>` `<keymap>` `<keyboard>` `<project_path>` `<sdk_path>`, role can be master or slave.
 
