@@ -32,4 +32,6 @@ If the project structure is different from default, you may specify it with the 
 
 ### Flashing
 
-To flash the keyboard, go to <YOUR_PATH>/qmk/keyboards/<YOUR_KEYBOARD>/precompiled and copy the firmware of one of the halves, connect the keyboard via USB, press the reset button twice to set the keyboard in flashing mode, wait for the storage of the keyboard to be recogniced and paste the firmware into the keyboard.
+To flash the keyboard, go to <YOUR_PATH>/qmk/keyboards/<YOUR_KEYBOARD>/precompiled and copy the firmware of one of the halves, connect the halve you want to flash via USB, press the reset button twice to set the keyboard in flashing mode, wait for the storage of the keyboard to be recognised and paste the firmware into the keyboard. Repeat this process for the other halve.
+
+If you flash the slave before the master they will link auomatically. If not, take the slave, hold the 3 thumb keys and press the reset button once to reset bluetooth bondings. Then do the same for the master.
